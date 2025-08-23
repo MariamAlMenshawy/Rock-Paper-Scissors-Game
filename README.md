@@ -1,6 +1,6 @@
 # Rock, Paper, Scissors Game
 
-A simple console-based C++ game where you play **Rock, Paper, Scissors** against the computer:
+A simple console-based C++ game where you play **Rock, Paper, Scissors** against the computer :
 - The user selects **rock, paper, or scissors**
 - The computer randomly selects its choice
 - The program determines the winner
