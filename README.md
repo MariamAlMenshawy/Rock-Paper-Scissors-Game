@@ -8,7 +8,7 @@ Create a **Rock, Paper, Scissors** game where:
 ## How to Run
 - Open the project in visual studio or any C++ IDE.
 - Build and run the program.
-- Enter how many round and your choice.
+- Enter the number of rounds and your choice for each round.
 
 ## Example Output
 <img width="300" height="425" alt="Rock,Paper,scissors" src="https://github.com/user-attachments/assets/6c8e0104-b6cc-43e2-b6d3-0d1bde6a2812" />
@@ -18,5 +18,6 @@ Create a **Rock, Paper, Scissors** game where:
 - Visual Studio
 
 ## Created By
-[Maryam Al Menshawy]
+[Maryam Al Menshawy](https://github.com/YourGitHubUsername)
+
 
