@@ -1,0 +1,22 @@
+# Rock, Paper, Scissors Game
+
+Create a **Rock, Paper, Scissors** game where:
+- The user selects **rock, paper, or scissors**
+- The computer randomly selects its choice
+- The program determines the winner
+
+## How to Run
+- Open the project in visual studio or any C++ IDE.
+- Build and run the program.
+- Enter how many round and your choice.
+
+## Example Output
+<img width="300" height="425" alt="Rock,Paper,scissors" src="https://github.com/user-attachments/assets/6c8e0104-b6cc-43e2-b6d3-0d1bde6a2812" />
+
+## Technologies
+- C++
+- Visual Studio
+
+## Created By
+[Maryam Al Menshawy]
+
