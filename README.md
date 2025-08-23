@@ -14,8 +14,8 @@ A simple console-based C++ game where you play **Rock, Paper, Scissors** against
 <img width="300" height="425" alt="Rock,Paper,scissors" src="https://github.com/user-attachments/assets/6c8e0104-b6cc-43e2-b6d3-0d1bde6a2812" />
 
 ## Technologies
-- C++
-- Visual Studio
+- **Language:** C++
+- **IDE:** Visual Studio
 
 ## Created By
 [Maryam Al Menshawy](https://github.com/MariamAlMenshawy)
