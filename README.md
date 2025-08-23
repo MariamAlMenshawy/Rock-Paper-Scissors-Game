@@ -18,6 +18,6 @@ Create a **Rock, Paper, Scissors** game where:
 - Visual Studio
 
 ## Created By
-[Maryam Al Menshawy](https://github.com/YourGitHubUsername)
+[Maryam Al Menshawy](https://github.com/MariamAlMenshawy)
 
 
